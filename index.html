@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asteroids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Touch controls (shown only on touch devices) -->
+    <div id="touch-controls">
+      <button class="touch-btn" id="btn-left"  data-key="ArrowLeft">&#9664;</button>
+      <button class="touch-btn" id="btn-thrust" data-key="ArrowUp">&#9650;</button>
+      <button class="touch-btn" id="btn-right" data-key="ArrowRight">&#9654;</button>
+      <button class="touch-btn" id="btn-fire"  data-key=" ">FIRE</button>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

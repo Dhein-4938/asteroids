@@ -1,0 +1,84 @@
+/* ── CSS custom properties ─────────────────────────────────────────────── */
+:root {
+  --color-bg:        #050810;
+  --color-fg:        #e8eaf0;
+  --color-accent:    #7eb8f7;
+  --color-dim:       #4a5568;
+  --color-danger:    #f56565;
+  --color-gold:      #f6c90e;
+
+  --font-pixel: 'Press Start 2P', monospace;
+
+  /* Layout zones */
+  --hud-height: 48px;
+}
+
+/* ── Reset / base ──────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-pixel);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+  overflow: hidden;
+}
+
+/* ── Game container ────────────────────────────────────────────────────── */
+#game-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#gameCanvas {
+  display: block;
+  background: var(--color-bg);
+  /* crisp pixel rendering */
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* ── Touch controls ────────────────────────────────────────────────────── */
+#touch-controls {
+  display: none;           /* hidden by default; JS enables on touch */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px 12px;
+  pointer-events: none;
+}
+
+#touch-controls.visible {
+  display: flex;
+}
+
+.touch-btn {
+  pointer-events: all;
+  background: rgba(126, 184, 247, 0.12);
+  border: 2px solid var(--color-accent);
+  color: var(--color-accent);
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  transition: background 0.1s;
+}
+
+.touch-btn:active,
+.touch-btn.pressed {
+  background: rgba(126, 184, 247, 0.3);
+}
