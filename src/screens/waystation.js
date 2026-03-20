@@ -2,7 +2,7 @@ import { wasPressed } from '../input.js';
 import { UI, WAYSTATION_ITEMS } from '../constants.js';
 
 // fuelChips: reserved for Phase C hyperspace mechanic — hidden from Phase A UI
-const VISIBLE_VISIBLE_WAYSTATION_ITEMS = VISIBLE_WAYSTATION_ITEMS.filter(item => item.id !== 'fuel_chip');
+const VISIBLE_WAYSTATION_ITEMS = WAYSTATION_ITEMS.filter(item => item.id !== 'fuel_chip');
 
 const FONT_TITLE = `${UI.FONT_LG} "Press Start 2P", monospace`;
 const FONT_MED   = `${UI.FONT_MD} "Press Start 2P", monospace`;
